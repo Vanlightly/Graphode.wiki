@@ -12,11 +12,11 @@ Not available yet
 ### Cross-Assembly Call Graph
 Shows the [WhaleRidesInc.WebService](https://github.com/Vanlightly/Graphode/tree/master/example-solutions/net40-with-app-configs/WhaleRidesInc) example application. Blue nodes are public methods, green node is a database.
 
-Displaying method name.
+Displaying assembly name.
 
 ![](https://github.com/Vanlightly/Graphode/blob/master/images/WhaleRidesIncAssemblyLabel.png)
 
-Displaying assembly name.
+Displaying method name.
 
 ![](https://github.com/Vanlightly/Graphode/blob/master/images/WhaleRidesIncMethodLabel.png)
 
