@@ -40,14 +40,14 @@ private int Multiply(int a, int b)
 This will generate the following triples:
 
 - parent, from -> to
-- DoSomething, 10 -> x
-- DoSomething, 2 -> y
-- DoSomething, return Multiply -> result
-- DoSomething, x -> arg 1 Multiply
-- DoSomething, y -> arg 2 Multiply
-- Multiply, arg 1, stack obj
-- Multiply, arg 2, stack obj
-- Multiply, stack obj, return
+- DoSomething, 10 -> stack obj x
+- DoSomething, 2 -> stack obj y
+- DoSomething, return Multiply -> stack obj result
+- DoSomething, stack obj x -> arg 1 Multiply
+- DoSomething, stack obj y -> arg 2 Multiply
+- Multiply, arg 1 -> stack obj
+- Multiply, arg 2 -> stack obj
+- Multiply, stack obj -> return
 
 Using this index of Triples, Graphode can walk backwards through the assignment graph in IL very fast.
 
