@@ -52,7 +52,7 @@ This will generate the following triples:
 Using this index of Triples, Graphode can walk backwards through the assignment graph in IL very fast.
 
 A more concrete example:
-```
+```csharp
 public interface IMyConfigClass
 {
    string OrdersConnectionString { get; }
