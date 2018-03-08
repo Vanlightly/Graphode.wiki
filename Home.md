@@ -48,12 +48,12 @@ This graph shows only the cross assembly calls. This means that each relationshi
 Notice how method C and D point to method F. In this graph C does not point to D as it does in reality. This is because this graph just shows that starting a C, we end up with a cross assembly call to F.
 
 ### Neo4j Console Example
-We can contrast the Public Methods Graph with the Cross Assembly Graph in the below screenshots. See the bottom right hand side:
+We can contrast the Public Methods Graph with the Cross Assembly Graph in the below screenshots of the sister application PorpoiseRidesInc.WebAPI which has the same structure but with async/await. See the bottom right hand side:
 
-Public Methods Graph of [WhaleRidesInc.WebService](https://github.com/Vanlightly/Graphode/tree/master/example-solutions/net40-with-app-configs/WhaleRidesInc) example application.
+Public Methods Graph of [PorpoiseRidesInc.WebAPI](https://github.com/Vanlightly/Graphode/tree/master/example-solutions/net462-with-app-configs/PorpoiseRidesInc) example application.
 ![](https://github.com/Vanlightly/Graphode/blob/master/images/WhalesRidesInc-PublicMethodsGraph.png)
 
-Cross Assembly Graph of [WhaleRidesInc.WebService](https://github.com/Vanlightly/Graphode/tree/master/example-solutions/net40-with-app-configs/WhaleRidesInc) example application.
+Cross Assembly Graph of [PorpoiseRidesInc.WebAPI](https://github.com/Vanlightly/Graphode/tree/master/example-solutions/net462-with-app-configs/PorpoiseRidesInc) example application.
 ![](https://github.com/Vanlightly/Graphode/blob/master/images/WhalesRidesInc-CrossAssembly.png)
 
 Green nodes are methods, red node is a database.
