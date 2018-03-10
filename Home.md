@@ -33,8 +33,6 @@ Shows the graph in full detail including private method calls:
 
 ![](https://github.com/Vanlightly/Graphode/blob/master/images/WhalesIncCallGraphFull.png)
 
-Not available yet.
-
 ### Public Method Graph
 Omits all private method calls. Of course those private methods still exist, but they are just not included in the graph.
 
@@ -48,7 +46,12 @@ This graph shows only the cross assembly calls. This means that each relationshi
 Notice how method C and D point to method F. In this graph C does not point to D as it does in reality. This is because this graph just shows that starting a C, we end up with a cross assembly call to F.
 
 ### Neo4j Console Example
-We can contrast the Public Methods Graph with the Cross Assembly Graph in the below screenshots of the sister application PorpoiseRidesInc.WebAPI which has the same structure but with async/await. See the bottom right hand side:
+We can contrast the Public Methods Graph with the Cross Assembly Graph in the below screenshots of the sister application PorpoiseRidesInc.WebAPI which has the same structure but with async/await. 
+
+See the bottom right hand side of each graph where the A-G methods are found:
+
+Full Graph of [PorpoiseRidesInc.WebAPI](https://github.com/Vanlightly/Graphode/tree/master/example-solutions/net462-with-app-configs/PorpoiseRidesInc) example application.
+![](https://github.com/Vanlightly/Graphode/blob/master/images/PorpoiseRidesInc-FullGraph.png)
 
 Public Methods Graph of [PorpoiseRidesInc.WebAPI](https://github.com/Vanlightly/Graphode/tree/master/example-solutions/net462-with-app-configs/PorpoiseRidesInc) example application.
 ![](https://github.com/Vanlightly/Graphode/blob/master/images/WhalesRidesInc-PublicMethodsGraph.png)
